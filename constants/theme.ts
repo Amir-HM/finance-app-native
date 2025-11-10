@@ -27,6 +27,122 @@ export const Colors = {
   },
 };
 
+// Finance App Colors (Ouro – Finance)
+export const FinanceColors = {
+  bg: {
+    page: '#F7F8FA',
+    card: '#FFFFFF',
+    cardTint: 'rgba(255,255,255,0.75)',
+  },
+  text: {
+    primary: '#111827',
+    secondary: '#6B7280',
+    inverse: '#FFFFFF',
+  },
+  divider: '#E5E7EB',
+  accent: {
+    blue: '#2F80ED',
+    green: '#22C55E',
+    orange: '#F97316',
+    violet: '#5B7CFF',
+  },
+  state: {
+    up: '#16A34A',
+    down: '#EF4444',
+  },
+  progress: {
+    blue: '#3B82F6',
+    green: '#10B981',
+    orange: '#FB923C',
+    pink: '#EC4899',
+  },
+  glass: {
+    tealA: '#2AA8A0',
+    tealB: '#1F7D89',
+  },
+  gradients: {
+    nestEgg: ['#2ECC71', '#22C55E'] as const,
+    business: ['#3B5BFF', '#5B7CFF'] as const,
+    personal: ['#F97316', '#FB923C'] as const,
+    glassTeal: ['#2AA8A0', '#1F7D89'] as const,
+  },
+  creditCards: {
+    coral: {
+      gradient: ['#FF5A3D', '#D93B3B'] as const,
+      textColor: '#FFFFFF',
+    },
+    violet: {
+      gradient: ['#8B7CFF', '#5E6BFF'] as const,
+      textColor: '#FFFFFF',
+    },
+    royal: {
+      gradient: ['#2D7BFF', '#184EDB'] as const,
+      textColor: '#FFFFFF',
+    },
+    neutral: {
+      gradient: ['#EFEFF3', '#B9C0CC'] as const,
+      textColor: '#111827',
+    },
+  },
+};
+
+// Spacing system (based on 8pt grid)
+export const Spacing = {
+  xxs: 4,
+  xs: 6,
+  sm: 8,
+  md: 12,
+  lg: 16,
+  xl: 20,
+  xxl: 24,
+  xxxl: 32,
+};
+
+// Border radius values
+export const Radius = {
+  xs: 8,
+  sm: 12,
+  md: 16,
+  lg: 20,
+  xl: 24,
+  pill: 999,
+};
+
+// Typography styles
+export const Typography = {
+  displayValue: {
+    fontSize: 32,
+    fontWeight: '600' as const,
+    lineHeight: 38,
+    letterSpacing: -0.5,
+  },
+  title: {
+    fontSize: 20,
+    fontWeight: '600' as const,
+    lineHeight: 24,
+  },
+  label: {
+    fontSize: 15,
+    fontWeight: '600' as const,
+    lineHeight: 18,
+  },
+  body: {
+    fontSize: 15,
+    fontWeight: '400' as const,
+    lineHeight: 20,
+  },
+  caption: {
+    fontSize: 13,
+    fontWeight: '400' as const,
+    lineHeight: 16,
+  },
+  micro: {
+    fontSize: 11,
+    fontWeight: '400' as const,
+    lineHeight: 13,
+  },
+};
+
 export const Fonts = Platform.select({
   ios: {
     /** iOS `UIFontDescriptorSystemDesignDefault` */
